@@ -1,0 +1,18 @@
+pwd
+ls
+ls -l
+mkdir OS
+cd OS
+touch sample.txt
+echo "Operating System Lab" > sample.txt
+cat sample.txt
+cp sample.txt copy.txt
+ls -l
+mv copy.txt newfile.txt
+ls
+rm newfile.txt
+date
+whoami
+clear
+cd ..
+rmdir OS
