@@ -34,13 +34,17 @@ void main()
                          }
 
         printf("\nFile No\t\tFile size\tBlock no.\tBlock size\tFragment");
+
         for(i = 0; i < pno; i++)
         {
-                printf("\n%d\t\t%d\t\t", i+1, psize[i]);
-                if(flags[i] == 1)
-                         printf("%d\t\t%d\t\t%d",allocation[i]+1,bsize[allocation[i]],
-(bsize[allocation[i]]-psize[i]));
-                else
-                         printf("0\t\t0\t\t0");
+        printf("\n%d\t\t%d\t\t", i+1, psize[i]);
+
+        if(flags[i] == 1)
+                printf("%d\t\t%d\t\t%d",
+                allocation[i]+1,
+                bsize[allocation[i]],
+                bsize[allocation[i]]-psize[i]);
+        else
+                printf("Not Allocated");
         }
 }

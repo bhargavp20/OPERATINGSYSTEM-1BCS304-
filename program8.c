@@ -11,13 +11,13 @@ int main()
         int ch,YN=1,i,l,f;
         char F[10],s[25];
 
-        printf("\n\n\tEnter the no of empty frames: ");
+        printf("Enter the no of empty frames: ");
         scanf("%d",&f);
 
-        printf("\n\n\tEnter the length of the string: ");
+        printf("Enter the length of the string: ");
         scanf("%d",&l);
 
-        printf("\n\n\tEnter the string: ");
+        printf("Enter the string: ");
         scanf("%s",s);
 
         for(i=0;i<f;i++)
@@ -25,9 +25,9 @@ int main()
 
         do
         {
-                printf("\n\n\t*********** MENU ***********");
-                printf("\n\n\t1:FIFO\n\n\t2:LRU \n\n\t4:EXIT");
-                printf("\n\n\tEnter your choice: ");
+                printf("\n*********** MENU ***********");
+                printf("\n1:FIFO\n2:LRU \n4:EXIT");
+                printf("\nEnter your choice: ");
                 scanf("%d",&ch);
 
                switch(ch)

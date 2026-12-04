@@ -41,8 +41,20 @@ void main()
                bf[ff[i]]=1;
                lowest=10000;
        }
-       printf("\nFile No\tFile Size \tBlock No\tBlock Size\tFragment");
-       for(i=1;i<=nf && ff[i]!=0;i++)
-        printf("\n%d\t\t%d\t\t%d\t\t%d\t\t%d",i,f[i],ff[i],b[ff[i]],frag[i]);
+       
+       printf("\nFile No\tFile Size\tBlock No\tBlock Size\tFragment");
+
+        for(i=1;i<=nf;i++)
+        {
+        if(ff[i]!=0)
+        {
+                printf("\n%d\t\t%d\t\t%d\t\t%d\t\t%d",
+                i,f[i],ff[i],b[ff[i]],frag[i]);
+        }
+        else
+        {
+                printf("\n%d\t\t%d\t\tNot Allocated",i,f[i]);
+        }
+        }
 
 }
